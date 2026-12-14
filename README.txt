@@ -1,0 +1,1 @@
+Run Run.bat with Python 3.12 and pygame installed. Setup: choose difficulty, open size dropdown, choose preset or Custom Size (2-50 rows and columns), choose maze type and algorithm, then Create Maze. Custom maze starts empty; edit walls and endpoints in Game.
